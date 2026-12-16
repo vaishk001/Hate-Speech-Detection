@@ -1,12 +1,14 @@
-# 🛡️ KRIXION — Advanced Multimodal Hate Speech Detection & Moderation System
+# 🛡️ Hate Speech Detection — Advanced Multimodal Hate Speech Detection & Moderation System
 
 > A professional Trust & Safety platform built with NiceGUI, Scikit-learn, PyTorch, DistilBERT, and EasyOCR.
+
+**[🌐 Live Demo](https://hate-speech-detector-nfjf.onrender.com)** (Render; may take a moment to wake up.)
 
 ---
 
 ## 📌 Project Overview
 
-**KRIXION** is a full-stack, multimodal hate speech detection and moderation system designed for real-world platforms. It classifies text and images into three categories:
+**Hate Speech Detection** is a full-stack, multimodal hate speech detection and moderation system designed for real-world platforms. It classifies text and images into three categories:
 
 | Label | Class | Description | Moderation Action |
 |-------|-------|-------------|-------------------|
@@ -18,14 +20,14 @@
 
 1. **Multilingual & Hinglish Support:** Native support for English, Hindi, and Hinglish (code-mixed) using a fine-tuned HinglishBERT model and custom-curated datasets.
 2. **Auto-Moderation & Toxicity Redaction Engine:** Simulates a real-world Trust & Safety pipeline. It automatically recommends a moderation action (Allow, Flag, Delete) and generates a "Safe Filter" redacted version of the text by censoring offensive words.
-3. **Multimodal OCR (Meme Analysis):** Hate speech often hides in memes and screenshots. KRIXION features an EasyOCR-powered image upload pipeline that extracts text from images and runs it through the hate speech classifiers.
+3. **Multimodal OCR (Meme Analysis):** Hate speech often hides in memes and screenshots. Hate Speech Detection features an EasyOCR-powered image upload pipeline that extracts text from images and runs it through the hate speech classifiers.
 4. **Sarcasm & Context Analysis Engine:** A sophisticated rule-based engine that detects sarcasm (e.g., "waah bhai kya baat hai"), group targeting ("in logo ko"), and self-deprecation to dynamically adjust the severity score, reducing false positives.
 
 ---
 
 ## 🤖 Models — 10 Classification Architecture
 
-KRIXION utilizes a 10-model architecture, allowing the system to balance inference speed with accuracy depending on the use case.
+Hate Speech Detection utilizes a 10-model architecture, allowing the system to balance inference speed with accuracy depending on the use case.
 
 | # | Model | Type | Speed | Best For |
 |---|-------|------|-------|----------|
@@ -45,7 +47,7 @@ KRIXION utilizes a 10-model architecture, allowing the system to balance inferen
 ## 🔬 Deep Dive: Trust & Safety Engines
 
 ### 1. Auto-Moderation & Redaction
-Instead of just returning a probability score, KRIXION outputs business logic:
+Instead of just returning a probability score, Hate Speech Detection outputs business logic:
 - **Redaction:** Identifies words like "stupid", "idiot", or severe slurs and censors them (e.g., `s*****`).
 - **Action Recommendation:** If hate density is high, recommends "Auto-Delete". If context risk is medium, recommends "Flag for Review".
 
